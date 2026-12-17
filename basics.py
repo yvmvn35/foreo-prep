@@ -9,7 +9,7 @@ for urun in urunler:
 
 
 def calculate_discount(price, rate):
-    print(price *(1-rate/100))
+    return price *(1-rate/100)
 result = calculate_discount(200, 25)
 print(result)
 
