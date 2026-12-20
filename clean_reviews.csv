@@ -1,0 +1,6 @@
+review_id,product,rating,country,text,is_positive
+1,LUNA,5.0,PL,Love it,True
+3,BEAR,4.0,PL,Visible lift,True
+4,BEAR,1.0,SE,Too expensive,False
+6,UFO,3.0,PL,Good but app is confusing,False
+7,ISSA,4.0,SE,No text.,True
